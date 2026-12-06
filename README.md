@@ -7,16 +7,11 @@
 Intelligent Systems Computer Science student specializing in **Data Analytics** with a growing focus on **Quality Assurance** and **Workflow Automation**. I audit relational data integrity, build full-stack and offline-first applications, and am currently open to **On-the-Job Training (OJT)** roles.
 
 <p>
-  <a href="https://kenji-v2-beta-green.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=fafafa" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/salvahan-kean-gabriel-e-06760537b">
-    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZhZmFmYSI+PHBhdGggZD0iTTQuOTggMy41QzQuOTggNC44OCAzLjg2IDYgMi41IDZTMSA0Ljg4IDEgMy41IDIuMTIgMSAzLjUgMXMxLjQ4IDEuMTIgMS40OCAyLjV6TTEgOGg0djE1SDFWOHptNy41IDBoMy44djIuMDVoLjA1Yy41My0xIDEuODMtMi4wNSAzLjc3LTIuMDUgNC4wMyAwIDQuNzggMi42NSA0Ljc4IDYuMVYyM2gtNHYtNy45YzAtMS44OC0uMDMtNC4zLTIuNjItNC4zLTIuNjMgMC0zLjAzIDIuMDUtMy4wMyA0LjE2VjIzaC00Vjh6Ii8+PC9zdmc%2B" alt="LinkedIn" />
-  </a>
-  <a href="mailto:keangabriel101@gmail.com">
-    <img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=fafafa" alt="Email" />
-  </a>
+  <a href="https://kenji-v2-beta-green.vercel.app"><img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=fafafa" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/salvahan-kean-gabriel-e-06760537b"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZhZmFmYSI+PHBhdGggZD0iTTQuOTggMy41QzQuOTggNC44OCAzLjg2IDYgMi41IDZTMSA0Ljg4IDEgMy41IDIuMTIgMSAzLjUgMXMxLjQ4IDEuMTIgMS40OCAyLjV6TTEgOGg0djE1SDFWOHptNy41IDBoMy44djIuMDVoLjA1Yy41My0xIDEuODMtMi4wNSAzLjc3LTIuMDUgNC4wMyAwIDQuNzggMi42NSA0Ljc4IDYuMVYyM2gtNHYtNy45YzAtMS44OC0uMDMtNC4zLTIuNjItNC4zLTIuNjMgMC0zLjAzIDIuMDUtMy4wMyA0LjE2VjIzaC00Vjh6Ii8+PC9zdmc%2B" alt="LinkedIn" /></a>
+  <a href="mailto:keangabriel101@gmail.com"><img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=fafafa" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=kenji0011&label=Views&color=18181b&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/stars/kenji0011?style=flat-square&label=Stars&color=18181b" alt="GitHub total stars" />
 </p>
 
 ## Selected Work
