@@ -1,39 +1,25 @@
 <!-- Profile README for kenji0011 (Kean Gabriel Salvahan) -->
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Kean Salvahan — Data Analytics, QA and Automation" src="./assets/hero-dark.svg" width="100%" />
-  </picture>
-</p>
+# Kean Gabriel Salvahan
 
-<p align="center">
-  <a href="https://kenji-v2-beta-green.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-18181b?style=flat-square&logo=vercel&logoColor=fafafa" alt="Portfolio" />
+**Data Analytics, QA & Automation** — Laguna, Philippines
+
+Intelligent Systems Computer Science student specializing in **Data Analytics** with a growing focus on **Quality Assurance** and **Workflow Automation**. I audit relational data integrity, build full-stack and offline-first applications, and am currently open to **On-the-Job Training (OJT)** roles.
+
+<p>
+  <a href="https://kenji-v2-beta-green.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=fafafa" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/salvahan-kean-gabriel-e-06760537b" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-18181b?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZhZmFmYSI+PHBhdGggZD0iTTQuOTggMy41QzQuOTggNC44OCAzLjg2IDYgMi41IDZTMSA0Ljg4IDEgMy41IDIuMTIgMSAzLjUgMXMxLjQ4IDEuMTIgMS40OCAyLjV6TTEgOGg0djE1SDFWOHptNy41IDBoMy44djIuMDVoLjA1Yy41My0xIDEuODMtMi4wNSAzLjc3LTIuMDUgNC4wMyAwIDQuNzggMi42NSA0Ljc4IDYuMVYyM2gtNHYtNy45YzAtMS44OC0uMDMtNC4zLTIuNjItNC4zLTIuNjMgMC0zLjAzIDIuMDUtMy4wMyA0LjE2VjIzaC00Vjh6Ii8+PC9zdmc%2B" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/salvahan-kean-gabriel-e-06760537b">
+    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZhZmFmYSI+PHBhdGggZD0iTTQuOTggMy41QzQuOTggNC44OCAzLjg2IDYgMi41IDZTMSA0Ljg4IDEgMy41IDIuMTIgMSAzLjUgMXMxLjQ4IDEuMTIgMS40OCAyLjV6TTEgOGg0djE1SDFWOHptNy41IDBoMy44djIuMDVoLjA1Yy41My0xIDEuODMtMi4wNSAzLjc3LTIuMDUgNC4wMyAwIDQuNzggMi42NSA0Ljc4IDYuMVYyM2gtNHYtNy45YzAtMS44OC0uMDMtNC4zLTIuNjItNC4zLTIuNjMgMC0zLjAzIDIuMDUtMy4wMyA0LjE2VjIzaC00Vjh6Ii8+PC9zdmc%2B" alt="LinkedIn" />
   </a>
   <a href="mailto:keangabriel101@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-18181b?style=flat-square&logo=gmail&logoColor=fafafa" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=fafafa" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=kenji0011&label=VIEWS&color=18181b&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=kenji0011&label=Views&color=18181b&style=flat-square" alt="Profile views" />
 </p>
 
-### About
-
-Intelligent Systems Computer Science student based in Laguna, Philippines, specializing in **Data Analytics** with a growing focus on **Quality Assurance** and **Workflow Automation**. I audit relational data integrity, build full-stack and offline-first applications, and am currently open to **On-the-Job Training (OJT)** roles.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="Automated QA pixel scanner divider" src="./assets/divider-dark.svg" width="100%" />
-  </picture>
-</p>
-
-### Selected Work
+## Selected Work
 
 | Project | Summary | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -43,7 +29,7 @@ Intelligent Systems Computer Science student based in Laguna, Philippines, speci
 | **Medical Center Bank** | Inventory optimization web application applying Monte Carlo simulation to determine optimal reorder points. | `Next.js` `TypeScript` `Tailwind` | [Repo](https://github.com/kenji0011/Inventory-System-Project) |
 | **Kasangkap-Hunt Chefbot** | NLP-driven Filipino recipe chatbot supporting natural-language ingredient queries and intent classification. | `Python` `TensorFlow` `Pandas` | [Repo](https://github.com/kenji0011/Chefbot_KasangKap-Hunt) |
 
-### Tech Stack
+## Tech Stack
 
 | Category | Technologies |
 | :--- | :--- |
@@ -52,21 +38,13 @@ Intelligent Systems Computer Science student based in Laguna, Philippines, speci
 | **Web & Mobile** | ![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=fafafa) ![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=fafafa) ![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs&logoColor=fafafa) ![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=fafafa) ![Vite](https://img.shields.io/badge/Vite-18181b?style=flat-square&logo=vite&logoColor=fafafa) ![Laravel](https://img.shields.io/badge/Laravel-18181b?style=flat-square&logo=laravel&logoColor=fafafa) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=fafafa) ![Flutter](https://img.shields.io/badge/Flutter-18181b?style=flat-square&logo=flutter&logoColor=fafafa) ![Rust](https://img.shields.io/badge/Rust-18181b?style=flat-square&logo=rust&logoColor=fafafa) |
 | **Systems & Tools** | ![C#](https://img.shields.io/badge/C%23-18181b?style=flat-square&logo=dotnet&logoColor=fafafa) ![Java](https://img.shields.io/badge/Java-18181b?style=flat-square&logo=openjdk&logoColor=fafafa) ![FastAPI](https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=fafafa) ![Git](https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=fafafa) ![Figma](https://img.shields.io/badge/Figma-18181b?style=flat-square&logo=figma&logoColor=fafafa) |
 
-### Credentials
+## Credentials
 
 - **IT Specialist — Data Analytics** — Certiport (Pearson VUE) · [Verify](https://www.credly.com/badges/7b325661-ef72-42ce-b7da-f942473c9273/public_url)
 - **TOPCIT** — Institute of Information & Communications Technology Planning & Evaluation (IITP)
 - **Google AI & ML Micro-Credentials** — Agent Fundamentals, Generative AI, PMLE Study Guide · [Profile](https://www.skills.google/public_profiles/b1f37c59-8b3b-49db-8249-d692905fa6d9)
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="Automated QA pixel scanner divider" src="./assets/divider-dark.svg" width="100%" />
-  </picture>
-</p>
-
-### Contribution Activity
+## Contribution Activity
 
 <p align="center">
   <picture>
